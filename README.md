@@ -1,14 +1,14 @@
 # Team project: portfolio
 
-### Description:
+## Description:
 
 A site that demonstrates the skills, experience and implemented projects of the developer. The site has a stylish and adaptive design, interactive elements, as well as several useful functions, such as the form for the inverse communication, changing the theme of the interface, widgets with frequent questions, skills, reviews customers and more.
 
 ![header-hero](./src/img/readme/header-hero.png)
 
----
 
-### Features:
+
+## Features:
 
 1. **Interface:**
 
@@ -82,9 +82,9 @@ A site that demonstrates the skills, experience and implemented projects of the 
 
 ![skils](./src/img/readme/skills.png)
 
----
 
-### Stages of implementation:
+
+## Stages of implementation:
 
 1. **Interface design:**
 
@@ -111,9 +111,9 @@ A site that demonstrates the skills, experience and implemented projects of the 
 
 ![menu](./src/img/readme/menu.png)
 
----
 
-### Advantages of using:
+
+## Advantages of using:
 
 - Stylish design and adaptability for any device.
 - Easy access to your contact information and the ability to quickly contact by
@@ -124,9 +124,9 @@ A site that demonstrates the skills, experience and implemented projects of the 
 - Smooth animations and interactive elements that improve interaction with the
   site.
 
----
 
-### Technologies used:
+
+## Technologies used:
 
 1. **Programming languages and technologies:**
 
